@@ -1,4 +1,4 @@
-{"generated":"2026-11-28T09:16:03+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-11-29T09:16:00+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -655,7 +655,7 @@
 {"id":"way/819066558","n":"Panzermuseum East","la":55.3492,"lo":11.50536,"c":"museum","w":"https://panzermuseumeast.dk/","o":"May-Oct Tu-Su 10:00-16:00"},
 {"id":"node/2959919953","n":"Papirmuseet","la":56.17063,"lo":9.55536,"c":"museum","w":"http://www.museumsilkeborg.dk/velkommen-til-papirmuseet"},
 {"id":"way/1367289908","n":"Pernille Lykkes Boder","la":55.39837,"lo":10.39391,"c":"museum"},
-{"id":"way/49512202","n":"Perron1","la":56.04363,"lo":9.92621,"c":"museum","w":"https://www.museumskanderborg.dk/perron-1","o":"10:00-18:00"},
+{"id":"way/49512202","n":"Perron1","la":56.04364,"lo":9.92625,"c":"museum","w":"https://www.museumskanderborg.dk/perron-1","o":"10:00-17:00"},
 {"id":"way/547703397","n":"Pibemagerhuset","la":57.0729,"lo":9.90239,"c":"museum","w":"https://sundbysamlingerne.dk/"},
 {"id":"way/171254332","n":"Polakhuset","la":56.44049,"lo":10.3406,"c":"museum"},
 {"id":"node/12049320176","n":"Politihistorisk Samling","la":55.43343,"lo":11.97058,"c":"museum","w":"https://politihistorisksamling.dk/"},
