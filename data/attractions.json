@@ -1,4 +1,4 @@
-{"generated":"2026-12-02T23:15:55+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-04T02:31:45+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -1062,6 +1062,7 @@
 {"id":"relation/3804771","n":"Enghave Dyre og Naturpark","la":55.52006,"lo":9.02092,"c":"zoo","w":"https://www.enghave-naturpark.dk/"},
 {"id":"node/12877833781","n":"Falkecenter Samsø ApS","la":55.81219,"lo":10.57527,"c":"zoo","w":"https://www.falkecenter.dk/","o":"11:00-12:00"},
 {"id":"way/1482262766","n":"Folkeparken","la":54.66543,"lo":11.33656,"c":"zoo"},
+{"id":"relation/22577606","n":"Fuglsang Dyrehave","la":55.56002,"lo":9.70367,"c":"zoo"},
 {"id":"way/1158410662","n":"Geder","la":57.09515,"lo":8.71503,"c":"zoo"},
 {"id":"way/37713283","n":"Givskud Zoo - Zootopia","la":55.8076,"lo":9.35137,"c":"zoo","w":"https://www.givskudzoo.dk"},
 {"id":"way/239888106","n":"Glad Zoo","la":55.4118,"lo":8.9638,"c":"zoo","w":"https://www.gladzoo.dk/"},
@@ -1391,7 +1392,7 @@
 {"id":"way/255281068","n":"Hostrup","la":56.56424,"lo":8.7629,"c":"burg"},
 {"id":"way/255283072","n":"Hvanstrup","la":56.81818,"lo":9.34668,"c":"burg"},
 {"id":"way/130414889","n":"Hvedholm","la":55.10532,"lo":10.19166,"c":"burg"},
-{"id":"way/242192650","n":"Hverringe","la":55.47978,"lo":10.69948,"c":"burg"},
+{"id":"way/242192650","n":"Hverringe","la":55.47979,"lo":10.69947,"c":"burg"},
 {"id":"way/125773779","n":"Hvidkilde","la":55.07274,"lo":10.53405,"c":"burg"},
 {"id":"way/257312111","n":"Hvidstedgaard","la":57.39546,"lo":10.07161,"c":"burg"},
 {"id":"way/257314037","n":"Hvolgaard","la":55.82685,"lo":9.51376,"c":"burg"},
