@@ -1,4 +1,4 @@
-{"generated":"2026-12-06T09:26:47+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-07T10:26:12+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -294,7 +294,7 @@
 {"id":"way/858294216","n":"glas","la":56.1972,"lo":10.67364,"c":"museum","w":"https://www.glaskunst.dk/"},
 {"id":"way/93080953","n":"Glud Museum","la":55.80663,"lo":9.99356,"c":"museum","w":"https://gludmuseum.dk/","o":"Apr-Oct 10:00-17:00,Mo off; week 26-32 Mo 10:00-17:00"},
 {"id":"way/372181142","n":"Glyngøre Kulturstation","la":56.76247,"lo":8.86804,"c":"museum","w":"https://www.glyngorekulturstation.dk/"},
-{"id":"node/9003315113","n":"Godskontor Slot og Malerisamling","la":55.18865,"lo":11.7246,"c":"museum"},
+{"id":"node/9003315113","n":"Godskontor Slot og Malerisamling","la":55.18866,"lo":11.72459,"c":"museum"},
 {"id":"node/4099595838","n":"Godthaab Hammerværk","la":56.96854,"lo":9.81183,"c":"museum","w":"https://godthaab-hammervaerk.dk/"},
 {"id":"way/211634787","n":"Grenen Kunstmuseum","la":57.73974,"lo":10.63404,"c":"museum","w":"https://galleri-grenen.dk/"},
 {"id":"way/106013746","n":"Grenzmuseum","la":55.38039,"lo":9.48131,"c":"museum","w":"https://www.genforeningsmuseet.dk/"},
