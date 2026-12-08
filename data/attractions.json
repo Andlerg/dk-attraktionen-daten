@@ -1,4 +1,4 @@
-{"generated":"2026-12-07T10:26:12+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-08T12:16:18+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -1068,6 +1068,7 @@
 {"id":"way/239888106","n":"Glad Zoo","la":55.4118,"lo":8.9638,"c":"zoo","w":"https://www.gladzoo.dk/"},
 {"id":"relation/16145065","n":"Hadsund Dyrehave","la":56.72508,"lo":10.11393,"c":"zoo"},
 {"id":"node/12836761656","n":"Hillerød Mini Zoo","la":55.95477,"lo":12.21819,"c":"zoo","w":"https://www.hillerødzoo.dk/"},
+{"id":"way/1590618108","n":"Holbæk Dyrehave","la":55.70364,"lo":11.6821,"c":"zoo"},
 {"id":"node/14076821217","n":"Hygge Dyrehave","la":56.50291,"lo":8.20876,"c":"zoo","w":"https://www.hyggedyrehave.dk","o":"Tu-Su 10:00-18:00"},
 {"id":"way/26952581","n":"Jyllands Park Zoo","la":56.09496,"lo":8.80768,"c":"zoo","w":"https://www.jyllandsparkzoo.dk/"},
 {"id":"way/224158630","n":"Jyllandsakvariet","la":56.70582,"lo":8.21582,"c":"zoo","w":"https://jyllandsakvariet.dk/"},
@@ -1088,7 +1089,6 @@
 {"id":"way/368396559","n":"Odsherred Zoo Rescue","la":55.82698,"lo":11.49236,"c":"zoo","w":"https://www.odsherreds-zoo.dk/"},
 {"id":"way/488319646","n":"Pangea Park Falster","la":54.76725,"lo":11.89294,"c":"zoo","w":"https://pangeapark.dk/falster/"},
 {"id":"way/1190752708","n":"Pangea Park Sjælland","la":55.45058,"lo":11.99872,"c":"zoo","w":"https://www.pangeapark.dk/","o":"Fr-Su 10:00-17:00; Mo-Th off; PH 10:00-17:00"},
-{"id":"node/5893516109","n":"PapegøjeLand","la":55.07813,"lo":8.65809,"c":"zoo","w":"https://www.papegojeland.dk/"},
 {"id":"way/1199353024","n":"Randers Dyrehave","la":56.44299,"lo":9.96017,"c":"zoo","w":"https://www.randers.dk/oplev/besoeg-naturen/naturomraader/fladbro-skov/dyrehaven/"},
 {"id":"way/88651395","n":"Randers Regnskov","la":56.45685,"lo":10.03226,"c":"zoo","w":"https://www.regnskoven.dk/"},
 {"id":"way/97102280","n":"Ree Park","la":56.26149,"lo":10.73697,"c":"zoo","w":"https://reepark.dk/"},
