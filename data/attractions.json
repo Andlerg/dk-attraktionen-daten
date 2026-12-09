@@ -1,4 +1,4 @@
-{"generated":"2026-12-08T12:16:18+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-09T13:29:31+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -1058,6 +1058,7 @@
 {"id":"way/500265980","n":"Dyrehaven i Nørreskoven","la":55.70826,"lo":9.57453,"c":"zoo","w":"https://www.vejle.dk/borger/mit-liv/natur-og-udeliv/i-skoven/dyrehaven-i-noerreskoven/"},
 {"id":"way/981351380","n":"Dyrehavn Engholm","la":55.77779,"lo":8.27232,"c":"zoo","w":"https://dyrehavenengholm.dk/","o":"Mo-Su 10:00-17:00"},
 {"id":"way/1551183903","n":"Dyrenes Verden","la":55.79475,"lo":9.0096,"c":"zoo","w":"https://dyrenesverden.com/"},
+{"id":"way/1591119210","n":"Dyreparken","la":57.44563,"lo":10.01208,"c":"zoo","w":"https://handicap.hjoerring.dk/dyreparken"},
 {"id":"way/386458200","n":"Dådyr","la":55.47652,"lo":9.14906,"c":"zoo"},
 {"id":"relation/3804771","n":"Enghave Dyre og Naturpark","la":55.52006,"lo":9.02092,"c":"zoo","w":"https://www.enghave-naturpark.dk/"},
 {"id":"node/12877833781","n":"Falkecenter Samsø ApS","la":55.81219,"lo":10.57527,"c":"zoo","w":"https://www.falkecenter.dk/","o":"11:00-12:00"},
