@@ -1,4 +1,4 @@
-{"generated":"2026-12-09T13:29:31+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-11T17:02:51+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -213,7 +213,6 @@
 {"id":"node/4142852929","n":"Esbjerg Spejdermuseum","la":55.48296,"lo":8.45064,"c":"museum","w":"http://www.esbjerg-spejdermuseum.dk/"},
 {"id":"way/138371575","n":"Esbjerg Wasserturm","la":55.46447,"lo":8.44995,"c":"museum","w":"https://www.esbjergmuseum.dk/"},
 {"id":"node/3894379991","n":"Esehusene","la":55.81859,"lo":8.18488,"c":"museum","w":"http://borkguide.dk/da_DK/esehusene-fiskerihistorie-du-kan-gaa-ind-i/"},
-{"id":"way/586860698","n":"Essotanken i Sorø","la":55.43887,"lo":11.5591,"c":"museum"},
 {"id":"node/320034052","n":"Europæisk Automobilmuseum","la":55.37397,"lo":10.50312,"c":"museum","w":"http://automuseum.dk/"},
 {"id":"node/11013647395","n":"Evolutionsmuseet","la":54.82581,"lo":11.50004,"c":"museum","w":"https://www.museumofevolution.com/","o":"Mo-Su 10:00-17:00"},
 {"id":"node/4809605098","n":"Experimentarium","la":55.7267,"lo":12.58006,"c":"museum","w":"https://www.experimentarium.dk/"},
