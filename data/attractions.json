@@ -1,4 +1,4 @@
-{"generated":"2026-12-12T15:57:37+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-13T15:03:27+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -920,7 +920,7 @@
 {"id":"way/1006160864","n":"Cable Fun Struer","la":56.49383,"lo":8.59481,"c":"freizeitpark","w":"https://cablefun.dk/"},
 {"id":"way/500237527","n":"Camp Adventure","la":55.2566,"lo":11.97846,"c":"freizeitpark","w":"https://campadventure.dk/","d":"Treetop climbing park"},
 {"id":"way/51264063","n":"Camping & Familiepark West","la":56.14046,"lo":8.29878,"c":"freizeitpark","w":"https://www.campingfamiliepark.dk"},
-{"id":"way/176483473","n":"Cirkusland","la":55.45305,"lo":11.34279,"c":"freizeitpark","w":"https://www.arena.dk/cirkusland/"},
+{"id":"way/176483473","n":"Cirkusland","la":55.45317,"lo":11.34279,"c":"freizeitpark","w":"https://www.arena.dk/cirkusland/"},
 {"id":"relation/18514036","n":"Congo Splash","la":54.81873,"lo":11.5124,"c":"freizeitpark"},
 {"id":"way/439820758","n":"Den Blå Lagune","la":55.89728,"lo":11.60515,"c":"freizeitpark"},
 {"id":"node/14071480839","n":"Den Blå Lagune indgagn (53)","la":55.89713,"lo":11.60404,"c":"freizeitpark"},
