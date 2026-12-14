@@ -1,4 +1,4 @@
-{"generated":"2026-12-13T15:03:27+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-14T16:31:58+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -477,7 +477,7 @@
 {"id":"way/635792101","n":"KØN","la":56.15721,"lo":10.21139,"c":"museum","w":"https://konmuseum.dk","o":"Tu, Th-Sa 10:00-17:00; We 10:00-20:00; Su 10:00-16:00; PH 10:00-16:00"},
 {"id":"way/594751858","n":"Køng Museum","la":55.10975,"lo":11.82568,"c":"museum"},
 {"id":"way/262436793","n":"Ladbyskibet","la":55.44525,"lo":10.61516,"c":"museum","o":"Tu-Su 10:00-16:00"},
-{"id":"way/241211959","n":"Landbomuseet Kolding","la":55.516,"lo":9.38852,"c":"museum","w":"https://landbomuseet.kolding.dk/"},
+{"id":"way/241211959","n":"Landbomuseet Kolding","la":55.516,"lo":9.38852,"c":"museum","w":"https://landbomuseet.dk"},
 {"id":"way/488276329","n":"Landbomuseet Lundekrog","la":55.49677,"lo":12.0932,"c":"museum","w":"http://lundekrog.net/","o":"May,Jun,Sep Su 11:00-17:00; Jul,Aug We-Su 11:00-17:00"},
 {"id":"way/239924287","n":"Landbomuseet på Birkendegaard","la":55.67241,"lo":11.20811,"c":"museum","w":"http://www.landbrugsmus.dk/"},
 {"id":"node/3476794800","n":"Landbrugsmuseet Fløjgården","la":55.52885,"lo":11.14652,"c":"museum","w":"http://www.flojgaarden-landbrugsmuseet.dk/i","o":"May-Oct We 10:00-16:00, Sa[1],Su[1] 10:00-16:00"},
