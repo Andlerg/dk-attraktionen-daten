@@ -1,4 +1,4 @@
-{"generated":"2026-12-14T16:31:58+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-15T21:03:32+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -1808,7 +1808,7 @@
 {"id":"way/224600258","n":"Tryggevælde","la":55.3349,"lo":12.2315,"c":"burg"},
 {"id":"way/280075601","n":"Trøjborg","la":55.02022,"lo":8.75582,"c":"burg"},
 {"id":"way/224570391","n":"Turebyholm","la":55.34748,"lo":12.09288,"c":"burg"},
-{"id":"way/280331738","n":"Tustrup","la":56.86655,"lo":9.95949,"c":"burg"},
+{"id":"way/280332125","n":"Tustrup","la":56.86651,"lo":9.96004,"c":"burg"},
 {"id":"way/280336132","n":"Tustrup","la":56.39665,"lo":10.18907,"c":"burg"},
 {"id":"way/163243971","n":"Tvilumgaard","la":56.25575,"lo":9.67972,"c":"burg"},
 {"id":"way/281162614","n":"Tybjerggaard","la":55.34812,"lo":11.80736,"c":"burg"},
