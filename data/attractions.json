@@ -1,4 +1,4 @@
-{"generated":"2026-12-16T12:58:08+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-17T07:47:05+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -924,7 +924,7 @@
 {"id":"relation/18514036","n":"Congo Splash","la":54.81873,"lo":11.5124,"c":"freizeitpark"},
 {"id":"way/439820758","n":"Den Blå Lagune","la":55.89728,"lo":11.60515,"c":"freizeitpark"},
 {"id":"node/14071480839","n":"Den Blå Lagune indgagn (53)","la":55.89713,"lo":11.60404,"c":"freizeitpark"},
-{"id":"node/6700902449","n":"Dinos Legeland","la":55.61966,"lo":12.57448,"c":"freizeitpark","w":"https://dinoslegeland.dk/oerestad/","s":"København S","o":"Mo-Fr 10:00-19:00; Sa,Su,PH,SH 09:00-19:00; Dec 24,Dec 31 09:00-15:00; Dec 25-30 09:00-19:00; Jan 01 11:00-19:00"},
+{"id":"node/6700902449","n":"Dinos Legeland","la":55.61966,"lo":12.57448,"c":"freizeitpark","w":"https://dinoslegeland.dk/oerestad/","o":"Mo-Fr 10:00-19:00; Sa,Su,PH,SH 09:00-19:00; Dec 24,Dec 31 09:00-15:00; Dec 25-30 09:00-19:00; Jan 01 11:00-19:00"},
 {"id":"way/98726845","n":"Djurs Sommerland","la":56.42469,"lo":10.54903,"c":"freizeitpark","w":"https://djurssommerland.dk/"},
 {"id":"way/992131509","n":"Event Park Danmark","la":55.80985,"lo":9.71147,"c":"freizeitpark","w":"https://eventparkdanmark.dk/"},
 {"id":"way/185758557","n":"Family Farm Fun Park","la":57.39753,"lo":9.76473,"c":"freizeitpark","w":"https://family-farm.dk/"},
