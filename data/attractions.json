@@ -1,4 +1,4 @@
-{"generated":"2026-12-18T07:07:14+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-19T06:48:21+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -572,7 +572,7 @@
 {"id":"way/708114939","n":"Museum Morten Korch","la":55.48123,"lo":9.98262,"c":"museum","w":"https://museum-mortenkorch.dk/"},
 {"id":"node/9090526686","n":"Museum of Illusions Copenhagen","la":55.67717,"lo":12.57067,"c":"museum","w":"https://moicopenhagen.com/","o":"Mo-Su 10:00-22:00"},
 {"id":"node/6704331499","n":"Museum Ovartaci","la":56.18647,"lo":10.18818,"c":"museum","w":"http://www.ovartaci.dk/","o":"10:00-16:00; Sa,Su,PH 12:00-16:00"},
-{"id":"way/607762533","n":"Museum Polakkasernen","la":54.67702,"lo":11.45383,"c":"museum","w":"https://polakkasernen.dk/","o":"Jul 1-Aug 31, week 42: 14:00-16:00"},
+{"id":"way/607762533","n":"Museum Polakkasernen","la":54.67702,"lo":11.45383,"c":"museum","w":"https://polakkasernen.dk/","o":"Jul 1-Aug 31 week 42: 14:00-16:00"},
 {"id":"way/312398273","n":"Museum Rebild","la":56.83127,"lo":9.8438,"c":"museum","w":"http://www.spillemandsmuseet.dk/","o":"Su 12:00-17:00; May-Sep 12:00-16:00; Jun-Aug 10:00-16:00; week 42 12:00-16:00"},
 {"id":"way/402008798","n":"Museum Silkeborg","la":56.16887,"lo":9.55308,"c":"museum","w":"http://www.museumsilkeborg.dk/"},
 {"id":"node/13701922921","n":"Museum Wegner","la":54.92855,"lo":8.88268,"c":"museum","w":"https://www.museumwegner.dk","o":"Tu-Su 10:00-17:00"},
