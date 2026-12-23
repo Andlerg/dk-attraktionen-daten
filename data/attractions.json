@@ -1,4 +1,4 @@
-{"generated":"2026-12-21T07:45:55+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-23T07:42:43+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -29,6 +29,7 @@
 {"id":"node/6058977531","n":"Assens Miniby","la":55.27311,"lo":9.89272,"c":"museum","w":"https://assensminiby.dk/","o":"Apr-Oct 08:00-18:00, Nov-Mar Mo-We 08:00-11:00"},
 {"id":"node/3721177177","n":"Ausstellung \"Lebendige Bilder\"","la":55.17512,"lo":14.95656,"c":"museum"},
 {"id":"node/1844515288","n":"Auto Galleriet","la":56.13278,"lo":9.0457,"c":"museum","w":"https://www.autogalleriet.dk/"},
+{"id":"node/14509429173","n":"Avedøre Flyveplads","la":55.61756,"lo":12.44133,"c":"museum","w":"https://forstadsmuseet.dk/historien-om/avedoere-flyveplads"},
 {"id":"way/95430466","n":"Avnø Naturcenter","la":55.08445,"lo":11.76274,"c":"museum","w":"https://naturstyrelsen.dk/naturoplevelser/naturskoler/sjaelland-lolland-og-falster/avnoe-naturcenter/","o":"Mo-Su 00:00-24:00"},
 {"id":"way/150092019","n":"Bakkehusmuseet","la":55.6683,"lo":12.53196,"c":"museum","w":"https://frederiksbergmuseerne.dk/da/bakkehuset/","o":"11:00-18:00; Sa-Su 11:00-17:00; Mo off"},
 {"id":"relation/2995078","n":"Ballerup Museum","la":55.73418,"lo":12.33842,"c":"museum","w":"https://www.ballerupmuseum.dk/","o":"Tu-Fr 10:00-15:00; Su 11:00-15:00"},
@@ -1104,7 +1105,7 @@
 {"id":"node/13030177463","n":"Ugleriget","la":55.42846,"lo":10.34409,"c":"zoo","w":"https://www.ugleriget.dk/","d":"Uglecenter hvor man kan bestille tid og derpå flyve og kæle med med ugler.","o":"\"Åbent efter aftale\""},
 {"id":"node/10787087690","n":"Vandlaboratoriet","la":56.04157,"lo":12.61303,"c":"zoo","o":"24/7"},
 {"id":"way/33453850","n":"Vindebyøre Playzoo","la":55.05463,"lo":10.63173,"c":"zoo"},
-{"id":"relation/6388844","n":"Zoologisk Have København","la":55.67205,"lo":12.52133,"c":"zoo","w":"https://www.zoo.dk/","o":"Jan-Mar 10:00-16:00; Apr-May: 09:00-17:00; Jun: 09:00-18:00; Jul-Aug 10: 09:00-20:00; Aug 11-Sep: 09:00-18:00; Oct: 09:00-17:00; Nov-Dec: 10:00-16:00; Dec 24: 10:00-14:00; Dec 31: 10:00-14:00"},
+{"id":"relation/6388844","n":"Zoologisk Have København","la":55.67205,"lo":12.52133,"c":"zoo","w":"https://www.zoo.dk/","o":"Jan-Mar 10:00-16:00; Apr-May: 09:00-17:00; Jun: 09:00-18:00; Jul 01-Aug 10: 09:00-20:00; Aug 11-Sep 30: 09:00-18:00; Oct: 09:00-17:00; Nov-Dec: 10:00-16:00; Dec 24: 10:00-14:00; Dec 31: 10:00-14:00"},
 {"id":"way/227295861","n":"Zoopark","la":55.22178,"lo":11.72181,"c":"zoo","w":"https://www.zoopark.dk/","o":"PH,Mo-Su 10:00-16:00"},
 {"id":"node/7650327004","n":"Øens Dyr","la":54.99044,"lo":11.88627,"c":"zoo","w":"https://oeensdyr.dk/"},
 {"id":"way/116701266","n":"Øresundsakvariet","la":56.04122,"lo":12.6109,"c":"zoo","w":"https://www.oresundsakvariet.ku.dk/","o":"Mo-Su 10:00-18:00, Mo-Fr 10:00-16:00, Sa,Su 10:00-17:00"},
