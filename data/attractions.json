@@ -1,4 +1,4 @@
-{"generated":"2026-12-23T07:42:43+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
+{"generated":"2026-12-24T07:46:22+00:00","source":"OpenStreetMap-Mitwirkende (ODbL), Auszug von Geofabrik","items":[
 {"id":"way/350702887","n":"Aa Mølle","la":56.54161,"lo":8.50325,"c":"museum"},
 {"id":"way/432939985","n":"Aabenraa Slotsmølle","la":55.04003,"lo":9.41414,"c":"museum"},
 {"id":"relation/12630847","n":"Aalborg Forsvars- og Garnisonsmuseum","la":57.05581,"lo":9.8827,"c":"museum","w":"https://www.forsvarsmuseum.dk/"},
@@ -1760,7 +1760,6 @@
 {"id":"way/166942729","n":"Svanholm","la":55.7837,"lo":11.93899,"c":"burg"},
 {"id":"node/1815238055","n":"Svanskes skanser og batterier","la":55.13961,"lo":15.144,"c":"burg"},
 {"id":"way/276562947","n":"Svenstrup","la":55.49194,"lo":11.95523,"c":"burg","w":"https://svenstrup.dk/"},
-{"id":"way/276589755","n":"Sæbygaard","la":55.55435,"lo":11.31445,"c":"burg"},
 {"id":"way/80475002","n":"Sæbygaard slot","la":57.33395,"lo":10.47873,"c":"burg"},
 {"id":"way/276590779","n":"Sædingegaard","la":54.7145,"lo":11.40594,"c":"burg"},
 {"id":"way/276776860","n":"Sø Hovedgård","la":56.90364,"lo":8.8476,"c":"burg"},
